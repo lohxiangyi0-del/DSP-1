@@ -1,6 +1,6 @@
 # DSP-1: Agentic Generative BI for Explainable Subscriber Churn Analytics
 
-Appendix and prototype artifacts for **Data Science Project I (DSP-1)** at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), contextualised around **TM Credence's Cortex 360 Subscriber Insights** (using a synthetic Malaysian telecommunications subscriber dataset rather than live customer data)
+Appendix and prototype artifacts for **Data Science Project I (DSP-1)** at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), contextualised around **TM Credence's Cortex 360 Subscriber Insights** (using a synthetic Malaysian telecommunications subscriber dataset)
 
 ## Repository Structure
 
